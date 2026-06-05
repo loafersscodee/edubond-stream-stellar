@@ -1,7 +1,7 @@
 ---
 name: StellarX Philippines Submission
 about: Submission issue for StellarX Philippines judges
-title: "Team #SungJinWHAT - EduBond Stream"
+title: "Team #loaferss - EduBond Stream"
 labels: "stellarx, submission"
 assignees: ""
 ---
@@ -22,7 +22,7 @@ Education grants and bond-style programs can be hard to reconcile when funding, 
 EduBond Stream uses Freighter wallet signing, Stellar testnet assets, Soroban RPC, and a Rust Soroban contract named EduBondStream. Blend is the documented future liquidity path for idle bond funding, with risk controls required before any yield routing is activated.
 
 ## GitHub Repository
-https://github.com/SungJinWHAT/education-outcome-bonds
+https://github.com/loafersscodee/edubond-stream-stellar
 
 ## Network & Deployment
 - Network: testnet
@@ -30,7 +30,7 @@ https://github.com/SungJinWHAT/education-outcome-bonds
 - Contract IDs / asset issuers (if any): set CONTRACT_ID after testnet deployment
 
 ## Team
-- SungJinWHAT - @SungJinWHAT
+- loaferss - @loafersscodee
 
 ## Novelty Note
 This is original StellarX Philippines work. It uses allowed open-source Stellar tooling, Soroban Rust SDK, the Stellar fullstack cheatsheet, AI-assisted development, and the disclosed Blend Protocol integration path.
